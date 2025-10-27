@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Configuración para osmdroid -->
+    <string name="osmdroid_base_path">/osmdroid</string>
+    <string name="osmdroid_cache_path">/osmdroid/cache</string>
+    <string name="osmdroid_tile_cache_maxsize">1000</string>
+    <string name="osmdroid_tile_cache_trimsize">100</string>
+</resources>
